@@ -1,7 +1,6 @@
 const http = require("node:http");
 const fs = require("node:fs");
 const path = require("node:path");
-
 const ROOT = __dirname;
 const PUBLIC = path.join(ROOT, "public");
 const PORT = Number(process.env.PORT || 3000);
